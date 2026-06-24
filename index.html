@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>BenCityDriver 🚗</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.png">
+  <style>
+    #map { height: 500px; width: 100%; }
+    #scoreboard, #ranking { font-size: 18px; margin: 10px; }
+  </style>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+  <h2>BenCityDriver – Missões Educativas</h2>
+  <div id="map"></div>
+  <div id="scoreboard">Pontos: <span id="score">0</span></div>
+  <div id="mission">Missão atual: Escola → Praça</div>
+  <div id="ranking">Ranking: <span id="medal">Nenhuma medalha</span></div>
+  <button onclick="scanQRCode()">Escanear QR Code</button>
+  <button onclick="connectMultiplayer()">Modo Multijogador</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
